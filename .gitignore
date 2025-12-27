@@ -1,0 +1,26 @@
+# Ignore contents inside these folders, but keep the empty folders themselves
+datasets/*
+keras-facenet_tf23/*
+keras-facenet-h5/*
+
+# Force Git to track the empty folders by including a placeholder file
+!datasets/.gitkeep
+!keras-facenet_tf23/.gitkeep
+!keras-facenet-h5/.gitkeep
+
+# Other common ignores (recommended)
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+ENV/
+.streamlit/
+.DS_Store
+Thumbs.db
+*.log
